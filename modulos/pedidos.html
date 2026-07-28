@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-<link rel="stylesheet" href="../css/pedido.css">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -13,39 +12,43 @@
 
 <body>
 
-
+    <div class="logo-home">
+        <a href="/index.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Home">
+        </a>
+    </div>
 
     <div class="container">
 
-        <form class="box">
+        <form class="box" id="formPedido">
 
-            <h1 class="title">REALIZAR PEDIDO</h1>
+            <h1 class="title has-text-centered">REALIZAR PEDIDO</h1>
 
             <div class="field">
                 <label class="label">Nombre</label>
                 <div class="control">
-                    <input class="input" type="text" placeholder="Ingrese su nombre">
+                    <input class="input" id="nombre" type="text" placeholder="Ingrese su nombre">
                 </div>
             </div>
 
             <div class="field">
                 <label class="label">Dirección</label>
                 <div class="control">
-                    <input class="input" type="text" placeholder="Ingrese su dirección">
+                    <input class="input" id="direccion" type="text" placeholder="Ingrese su dirección">
                 </div>
             </div>
 
             <div class="field">
                 <label class="label">Teléfono</label>
                 <div class="control">
-                    <input class="input" type="tel" placeholder="Ingrese su teléfono">
+                    <input class="input" id="telefono" type="tel" placeholder="Ingrese su teléfono">
                 </div>
             </div>
 
             <div class="field">
                 <label class="label">Email</label>
                 <div class="control">
-                    <input class="input" type="email" placeholder="Ingrese su correo">
+                    <input class="input" id="email" type="email" placeholder="Ingrese su correo">
                 </div>
             </div>
 
@@ -53,7 +56,8 @@
                 <label class="label">Método de Pago</label>
                 <div class="control">
                     <div class="select is-fullwidth">
-                        <select>
+                        <select id="pago">
+                            <option value="">Seleccione un método</option>
                             <option>Efectivo</option>
                             <option>Tarjeta</option>
                             <option>Nequi</option>
@@ -66,28 +70,25 @@
             <div class="field">
                 <label class="label">Comentario del Pedido</label>
                 <div class="control">
-                    <textarea class="textarea" placeholder="Escriba un comentario"></textarea>
+                    <textarea class="textarea" id="comentario" placeholder="Escriba un comentario"></textarea>
                 </div>
             </div>
 
             <div class="field">
                 <div class="control">
-                    <button class="button is-success is-fullwidth">
+                    <button type="submit" class="button is-success is-fullwidth">
                         Enviar Pedido
                     </button>
                 </div>
             </div>
 
-
-            <div class="logo-home">
-                <a href="/index.html">
-                    <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Home">
-                </a>
-            </div>
-
         </form>
 
     </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="../js/pedidos.js"></script>
 
 </body>
 

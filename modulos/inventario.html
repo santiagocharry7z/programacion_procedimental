@@ -1,91 +1,142 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>inventario</title>
+    <title>Inventario</title>
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
     <link rel="stylesheet" href="../css/inventario.css">
+
 </head>
 
 <body>
 
-<div class="container">
-    
-    <form class="box">
+    <div class="container">
 
-        <h2 class="title is-4">Formulario de Inventario</h2>
+        <form class="box" id="formInventario">
 
-        <div class="field">
-            <label class="label">Codigo_Producto</label>
-            <div class="control">
-                <input class="input" type="text" placeholder="Ingrese el código">
+            <h2 class="title is-4 has-text-centered">
+                Formulario de Inventario
+            </h2>
+
+
+            <div class="field">
+                <label class="label">Código Producto</label>
+                <div class="control">
+                    <input 
+                    class="input" 
+                    id="codigo" 
+                    type="text" 
+                    placeholder="Ingrese el código">
+                </div>
             </div>
+
+
+            <div class="field">
+                <label class="label">Nombre Producto</label>
+                <div class="control">
+                    <input 
+                    class="input" 
+                    id="nombre" 
+                    type="text" 
+                    placeholder="Ingrese el nombre">
+                </div>
+            </div>
+
+
+            <div class="field">
+                <label class="label">Precio Unitario</label>
+                <div class="control">
+                    <input 
+                    class="input" 
+                    id="precio" 
+                    type="number" 
+                    placeholder="Ingrese el precio">
+                </div>
+            </div>
+
+
+            <div class="field">
+                <label class="label">Cantidad Producto</label>
+                <div class="control">
+                    <input 
+                    class="input" 
+                    id="cantidad" 
+                    type="number" 
+                    placeholder="Ingrese la cantidad">
+                </div>
+            </div>
+
+
+            <div class="field">
+                <label class="label">Marca Producto</label>
+                <div class="control">
+                    <input 
+                    class="input" 
+                    id="marca" 
+                    type="text" 
+                    placeholder="Ingrese la marca">
+                </div>
+            </div>
+
+
+            <div class="field">
+                <label class="label">Categoría Producto</label>
+                <div class="control">
+                    <input 
+                    class="input" 
+                    id="categoria" 
+                    type="text" 
+                    placeholder="Ingrese la categoría">
+                </div>
+            </div>
+
+
+            <div class="field">
+                <label class="label">Unidad de Medida</label>
+                <div class="control">
+                    <input 
+                    class="input" 
+                    id="unidad" 
+                    type="text" 
+                    placeholder="Ingrese la unidad de medida">
+                </div>
+            </div>
+
+
+            <div class="field">
+                <div class="control">
+                    <button 
+                    type="submit" 
+                    class="button is-primary is-fullwidth">
+                        Guardar
+                    </button>
+                </div>
+            </div>
+
+
+        </form>
+
+
+        <div class="logo-home">
+            <a href="/index.html">
+                <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Home">
+            </a>
         </div>
 
-        <div class="field">
-            <label class="label">Nombre_producto</label>
-            <div class="control">
-                <input class="input" type="text" placeholder="Ingrese el nombre">
-            </div>
-        </div>
 
-        <div class="field">
-            <label class="label">Precio_unitario</label>
-            <div class="control">
-                <input class="input" type="number" placeholder="Ingrese el precio">
-            </div>
-        </div>
-
-        <div class="field">
-            <label class="label">Cantidad_Producto</label>
-            <div class="control">
-                <input class="input" type="number" placeholder="Ingrese la cantidad">
-            </div>
-        </div>
-
-        <div class="field">
-            <label class="label">Marca_producto</label>
-            <div class="control">
-                <input class="input" type="text" placeholder="Ingrese la marca">
-            </div>
-        </div>
-
-        <div class="field">
-            <label class="label">Categoria_Producto</label>
-            <div class="control">
-                <input class="input" type="text" placeholder="Ingrese la categoría">
-            </div>
-        </div>
-
-        <div class="field">
-            <label class="label">Unidad_Medida</label>
-            <div class="control">
-                <input class="input" type="text" placeholder="Ingrese la unidad de medida">
-            </div>
-        </div>
-
-        <div class="field">
-            <div class="control">
-                <button class="button is-primary">Guardar</button>
-            </div>
-        </div>
-        <body>
-
-
-    <div class="logo-home">
-        <a href="/index.html">
-            <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Home">
-        </a>
     </div>
 
-</body>
 
-    </form>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-</div>
+    <script src="../js/inventario.js"></script>
+
+
 </body>
 
 </html>

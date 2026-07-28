@@ -1,100 +1,256 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Registrar Usuarios</title>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+
+    
     <link rel="stylesheet" href="../css/usuarios.css">
+
 </head>
+
 
 <body>
 
-  
 
     <div class="logo-home">
-        <a href="/index.html">
+
+        <a href="../index.html">
             <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Home">
         </a>
+
     </div>
 
-   
+
 
     <div class="container">
 
-        <form class="box">
 
-            <h1 class="title">REGISTRAR USUARIO</h1>
+        <form class="box" id="formUsuarios">
+
+
+            <h1 class="title has-text-centered">
+                REGISTRAR USUARIO
+            </h1>
+
+
 
             <div class="field">
-                <label class="label">Nombre completo</label>
+
+                <label class="label">
+                    Nombre completo
+                </label>
+
                 <div class="control">
-                    <input class="input" type="text" placeholder="Ingrese su nombre completo">
+
+                    <input 
+                    class="input"
+                    id="nombre"
+                    type="text"
+                    placeholder="Ingrese su nombre completo">
+
                 </div>
+
             </div>
 
-            <div class="field">
-                <label class="label">Email</label>
-                <div class="control">
-                    <input class="input" type="email" placeholder="Ingrese su email">
-                </div>
-            </div>
+
+
+
 
             <div class="field">
-                <label class="label">Celular</label>
+
+                <label class="label">
+                    Email
+                </label>
+
                 <div class="control">
-                    <input class="input" type="tel" placeholder="Ingrese su celular">
+
+                    <input
+                    class="input"
+                    id="email"
+                    type="email"
+                    placeholder="Ingrese su email">
+
                 </div>
+
             </div>
 
-            <div class="field">
-                <label class="label">Fecha de nacimiento</label>
-                <div class="control">
-                    <input class="input" type="date">
-                </div>
-            </div>
+
+
+
 
             <div class="field">
-                <label class="label">Género</label>
+
+                <label class="label">
+                    Celular
+                </label>
+
                 <div class="control">
+
+                    <input
+                    class="input"
+                    id="celular"
+                    type="tel"
+                    placeholder="Ingrese su celular">
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="field">
+
+                <label class="label">
+                    Fecha de nacimiento
+                </label>
+
+                <div class="control">
+
+                    <input
+                    class="input"
+                    id="fecha"
+                    type="date">
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="field">
+
+                <label class="label">
+                    Género
+                </label>
+
+
+                <div class="control">
+
                     <div class="select is-fullwidth">
-                        <select>
-                            <option>Masculino</option>
-                            <option>Femenino</option>
-                            <option>Otro</option>
+
+                        <select id="genero">
+
+                            <option value="">
+                                Seleccione
+                            </option>
+
+                            <option>
+                                Masculino
+                            </option>
+
+                            <option>
+                                Femenino
+                            </option>
+
+                            <option>
+                                Otro
+                            </option>
+
                         </select>
+
+
                     </div>
+
                 </div>
+
             </div>
 
-            <div class="field">
-                <label class="label">Dirección</label>
-                <div class="control">
-                    <input class="input" type="text" placeholder="Ingrese su dirección">
-                </div>
-            </div>
+
+
+
 
             <div class="field">
-                <label class="label">Contraseña</label>
+
+                <label class="label">
+                    Dirección
+                </label>
+
+
                 <div class="control">
-                    <input class="input" type="password" placeholder="Ingrese su contraseña">
+
+                    <input
+                    class="input"
+                    id="direccion"
+                    type="text"
+                    placeholder="Ingrese su dirección">
+
                 </div>
+
             </div>
 
+
+
+
+
             <div class="field">
+
+                <label class="label">
+                    Contraseña
+                </label>
+
+
                 <div class="control">
-                    <button class="button is-success is-fullwidth">
+
+                    <input
+                    class="input"
+                    id="password"
+                    type="password"
+                    placeholder="Ingrese su contraseña">
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="field">
+
+                <div class="control">
+
+                    <button 
+                    type="submit"
+                    class="button is-success is-fullwidth">
+
                         Registrar
+
                     </button>
+
+
                 </div>
+
             </div>
+
+
 
         </form>
 
+
     </div>
 
-</body>
 
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+    
+    <script src="../js/usuarios.js"></script>
+
+
+</body>
 </html>
